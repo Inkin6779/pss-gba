@@ -55,8 +55,8 @@
         const fileName = params.get("file-name");
         const gameDiv = document.getElementById("game");
 
-        // Allow .sfc, .smc, and .zip (standard SNES formats)
-        const VALID_EXTS = [".sfc", ".smc", ".zip"];
+        // Allow .gba, and .zip (standard GBA formats)
+        const VALID_EXTS = [".gba", ".zip"];
 
         function isValidRom(name) {
             if (!name) return false;
